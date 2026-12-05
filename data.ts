@@ -1,0 +1,12 @@
+export type Product = {id:number;name:string;category:string;price:number;oldPrice?:number;tag?:string;color:string;image:string;description:string;fit:string};
+export const products:Product[] = [
+{id:1,name:'The Modern Muse Dress',category:'Dresses',price:4890,oldPrice:5890,tag:'BESTSELLER',color:'Ink navy',image:'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=900',description:'A considered silhouette that moves effortlessly from the boardroom to dinner.',fit:'Tailored · Midi · Stretch lining'},
+{id:2,name:'The Power Blazer',category:'Blazers',price:6290,tag:'NEW ARRIVAL',color:'Warm stone',image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=900',description:'A softly structured blazer with a clean shoulder and an elegant drape.',fit:'Relaxed tailored · Single button'},
+{id:3,name:'Everyday Authority Shirt',category:'Shirts',price:2890,color:'Ivory',image:'https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=900',description:'The forever shirt, refined in breathable cotton with thoughtful details.',fit:'Regular · Cotton poplin'},
+{id:4,name:'The Essential Trouser',category:'Trousers',price:3590,color:'Charcoal',image:'https://images.unsplash.com/photo-1506629905607-d9b7b4b4f4f0?w=900',description:'A flattering high-rise trouser designed for long days and repeat wears.',fit:'High rise · Straight leg'},
+{id:5,name:'After Hours Co-ord',category:'Sets',price:5490,tag:'LIMITED EDITION',color:'Olive',image:'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900',description:'An easy two-piece set for days when the calendar has no gaps.',fit:'Easy fit · Two piece'},
+{id:6,name:'The Quiet Statement Skirt',category:'Skirts',price:3290,color:'Chocolate',image:'https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=900',description:'Fluid movement and a considered cut make this an effortless wardrobe anchor.',fit:'A-line · Midi'},
+{id:7,name:'The Weekender Tote',category:'Accessories',price:2490,color:'Tan',image:'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=900',description:'A structured everyday companion with room for everything that matters.',fit:'One size · Vegan leather'},
+{id:8,name:'The Signature Knit',category:'Tops',price:3190,color:'Oatmeal',image:'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=900',description:'A lightweight knit that layers beautifully across seasons.',fit:'Soft fit · Fine knit'}
+];
+export const categories=['All','Dresses','Blazers','Shirts','Trousers','Sets','Skirts','Accessories','Tops'];
